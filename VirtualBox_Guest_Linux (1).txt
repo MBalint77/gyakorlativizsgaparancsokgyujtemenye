@@ -1,0 +1,8 @@
+Linux kennen hiba VirtualBox Guest Additions
+
+sudo apt update
+sudo apt install build-essential dkms linux-headers-$(uname -r)
+
+
+sudo reboot
+

@@ -1,0 +1,18 @@
+apt update - csomaglista frissítés
+apt upgrade - programok frissítése
+apt install - program telepítés
+apt remove - program törlés
+apt purge - teljes törlés configgal
+apt autoremove - felesleges csomagok törlése
+apt search - csomag keresése
+apt show - csomag információ
+apt list --installed - telepített csomagok listája
+apt list --upgradable - frissíthető csomagok
+apt reinstall - újratelepítés
+apt clean - cache törlés
+apt autoclean - régi cache törlés
+apt depends - függőségek megtekintése
+apt rdepends - fordított függőségek
+apt full-upgrade - teljes rendszerfrissítés
+apt download - letöltés telepítés nélkül
+apt --fix-broken install - hibás függőségek javítása
